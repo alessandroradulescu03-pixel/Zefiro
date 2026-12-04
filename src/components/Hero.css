@@ -40,6 +40,9 @@
 .hero.is-ready .hero__lead,
 .hero.is-ready .hero__ctas { opacity: 1; transform: none; }
 .hero .btn--ghost { --b-fg: var(--white); --b-bd: rgba(185, 199, 224, 0.35); --b-hover: var(--white); --b-hfg: var(--navy); }
+.hero__ctas { align-items: center; }
+.hero__alt.btn { min-height: 46px; padding: 0 20px; font-size: 14px; gap: 10px; }
+.hero__alt.btn .ico { width: 16px; height: 16px; }
 
 .hero__art { position: relative; width: 100%; max-width: 720px; justify-self: end; }
 .comp { width: 100%; height: auto; overflow: visible; }

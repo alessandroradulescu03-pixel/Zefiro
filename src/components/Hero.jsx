@@ -176,11 +176,11 @@ export default function Hero() {
             Progettiamo e sviluppiamo esperienze digitali su misura per aziende, professionisti e brand che vogliono distinguersi online.
           </p>
           <div className="hero__ctas">
-            <Button href="#/progetti" onClick={e => { e.preventDefault(); navTo({ to: "/progetti", label: "Progetti" }); }}>
-              Scopri i progetti
-            </Button>
-            <Button variant="ghost" href="#/contatti" onClick={e => { e.preventDefault(); navTo({ to: "/contatti", label: "Contatti" }); }}>
+            <Button href="#/contatti" onClick={e => { e.preventDefault(); navTo({ to: "/contatti", label: "Contatti" }); }}>
               Parliamo del tuo progetto
+            </Button>
+            <Button variant="ghost" className="hero__alt" href="#/progetti" onClick={e => { e.preventDefault(); navTo({ to: "/progetti", label: "Progetti" }); }}>
+              Scopri i progetti
             </Button>
           </div>
         </div>
